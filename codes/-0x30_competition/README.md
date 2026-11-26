@@ -27,3 +27,14 @@
 比赛平台优先按官方编号归档。若同题存在多个版本，可以在题号后追加短备注，但仍保持 `<source><contestID><problemID>.<suffix>` 这样的主形态。
 
 知识点目录只作为复习索引；新题代码默认先放到这里的来源目录，再按需要从知识点 README 或题单链接回来。
+
+## 近期归档
+
+| 比赛 | 目录 | 内容 |
+| --- | --- | --- |
+| [Codeforces 2231](https://codeforces.com/contest/2231) | [`2231`](./-0x33_codeforces/2231/) | A–C；原根目录 `tmp/`。 |
+| [Codeforces 2246](https://codeforces.com/contest/2246) | [`2246`](./-0x33_codeforces/2246/) | A–D；原根目录 `2246/`。 |
+| [AtCoder ABC459](https://atcoder.jp/contests/abc459) | [`abc459`](./-0x34_atcoder/abc459/) | A–D 和未完成的 E 草稿；原根目录 `tmp2/`。 |
+| [2026 年上海市临港五校程序设计邀请赛](https://www.luogu.com.cn/contest/367488) | [`lingang_2026`](./-0x3F_misc/lingang_2026/) | A、B、C、E、F、H、I；原根目录 `lingang_2026/`。 |
+
+归档保存的是当时的解题代码，不代表已验证通过评测；未完成的骨架使用 `.draft.cpp` 后缀标记。

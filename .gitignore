@@ -1,3 +1,19 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Editor backups and local caches
+*.swp
+*.swo
+*~
+*.bak
+.cache/
+__pycache__/
+*.py[cod]
+
+# Disposable local experiments (archive useful source files under codes/)
+/scratch/
+
 # Prerequisites
 *.d
 

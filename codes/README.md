@@ -59,3 +59,10 @@
 ## 兜底目录
 
 `misc` 目录只用于短期或无法稳定归类的内容。能确定来源的题目不要长期放在 misc；能抽成模板的代码不要长期放在 model 或 topic 目录。
+
+## 临时文件与对拍
+
+- 临时写题后，将有保留价值的源码按来源归档；比赛记录入口见 [`-0x30_competition/README.md`](./-0x30_competition/README.md)。
+- 纯临时实验可以放在仓库根目录的 `scratch/`，该目录不参与 Git 同步；需要备份的源码应移到 `codes/` 后提交。
+- 根目录 [`dp/`](../dp/) 是对拍工作区，保留生成器、标准解、待测解和对拍脚本；运行产物统一写入已忽略的 `dp/.tmp/`。它与 AtCoder Educational DP Contest 的 [`dp/`](./-0x30_competition/-0x34_atcoder/dp/) 分别保存。
+- `.cph/`、`.vscode/build/`、系统元数据、Python 缓存和编辑器备份由 `.gitignore` 排除；不要使用忽略所有 `tmp*.cpp` 的规则，以免遗漏比赛草稿。
